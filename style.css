@@ -1,0 +1,90 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: hsl(275, 100%, 97%);
+}
+
+.background{
+    width: 100vw;
+}
+
+.backmob{
+    display: none;
+}
+
+.container{
+    position: absolute;
+    top: 0;
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+
+.card{
+    background-color: white;
+    padding: 2em;
+    border-radius: 10px;
+    width: 35%;
+}
+
+.top{
+    display: flex;
+    gap:1rem;
+}
+
+.questions{
+    margin-top: 1.5rem;
+}
+
+h1{
+    font-weight: 900;
+    font-size: 2.7rem;
+    color: hsl(292, 42%, 14%);
+}
+
+.question{
+    font-weight: bold;
+    padding: 0.5em;
+    margin-top: 0.3em ;
+    color: hsl(292, 42%, 14%);
+}
+
+.answer{
+    padding: 0.5em;
+    margin-top: 0.3em;
+    font-size: 0.8rem;
+    font-weight: lighter;
+}
+
+.questionContainer{
+    display: flex;
+    justify-content: space-between;
+}
+
+.question:hover{
+    color: hsl(292, 16%, 49%);
+}
+
+a{
+    text-decoration: none;
+}
+
+@media(max-width:700px){
+    .card{
+        width: 90%;
+    }
+
+    .backmob{
+        display: block;
+    }
+
+    .backdesk{
+        display: none;
+    }
+}
